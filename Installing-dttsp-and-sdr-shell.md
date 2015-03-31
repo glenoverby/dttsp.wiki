@@ -4,7 +4,7 @@ Distribution Specific Instructions
 
 ## Fedora 14
 
-1 Install prerequisite packages  
+*  Install prerequisite packages  
 
 if fedora was installed from the live cd:
 >sudo yum install subversion autoconf gcc gcc-c++
@@ -20,15 +20,15 @@ install depenencies for dttsp:
 install dependencies for usbsoftrock:  
 >		sudo yum install libusb1-devel ncurses-devel
 
-2 Run 'qmake-qt4' to build the Makefile, then 'make' to build sdr-shell.
+* Run 'qmake-qt4' to build the Makefile, then 'make' to build sdr-shell.
 
-3 Add yourself to the audio and jackusers groups in /etc/group.
+* Add yourself to the audio and jackusers groups in /etc/group.
 
-4 Configure udev to set usbsoftrock permissions (see below)
+* Configure udev to set usbsoftrock permissions (see below)
 
 ## Ubuntu 10.10
 
-1 From a live CD installation of Ubuntu, Xubuntu or lubuntu, install
+* From a live CD installation of Ubuntu, Xubuntu or lubuntu, install
 
 Packages needed to build dttsp:
 >sudo apt-get install automake build-essential subversion 
@@ -45,19 +45,19 @@ Packages needed to build sdr-shell:
 >sudo apt-get install qt4-qmake libqt4-dev 
 >sudo apt-get install libhamlib++-dev pkg-config 
 
-(2) Run 'qmake-qt4' to build the Makefile, then 'make' to build sdr-shell.
+* Run 'qmake-qt4' to build the Makefile, then 'make' to build sdr-shell.
 
-(3) Add yourself to the audio and video groups in /etc/group.
+* Add yourself to the audio and video groups in /etc/group.
 
 >sudo usermod -G audio -a <user>
 >sudo usermod -G video -a <user>
 
-(4) If you did not answer 'yes' to the jack installation question about
+* If you did not answer 'yes' to the jack installation question about
 real-time priorities, you may reconfigure it for real-time priorities with:
 
 >sudo dpkg-reconfigure -p high jackd
 
-(5) Configure udev to set usbsoftrock permissions (see below)
+* Configure udev to set usbsoftrock permissions (see below)
 
 ## All Linux Systems
 
@@ -77,5 +77,6 @@ name.
 
 Use jack_metro, a metronome, to figure out which ports are your speakers, etc.
 
-## Sdr-shell was once buildable for OSX, and may still be.
+## OSX
 
+Sdr-shell was once buildable for OSX, and may still be.
