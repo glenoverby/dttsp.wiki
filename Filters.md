@@ -1,9 +1,9 @@
 Here's a great description of the DttSP filters:  
->[http://kc.flex-radio.com/KnowledgebaseArticle50437.aspx](http://kc.flex-radio.com/KnowledgebaseArticle50437.aspx)
+[http://kc.flex-radio.com/KnowledgebaseArticle50437.aspx](http://kc.flex-radio.com/KnowledgebaseArticle50437.aspx)
 
 This message quotes Bob, NH4Y, talking about testing the dttsp filters.
 
->>[http://mail.flex-radio.biz/pipermail/flexradio_flex-radio.biz/2007-October/019052.html](http://mail.flex-radio.biz/pipermail/flexradio_flex-radio.biz/2007-October/019052.html)
+[http://mail.flex-radio.biz/pipermail/flexradio_flex-radio.biz/2007-October/019052.html](http://mail.flex-radio.biz/pipermail/flexradio_flex-radio.biz/2007-October/019052.html)
 
 [http://flexradio.flex-radio.narkive.com/dUks42BP/powersdr-filter-bandwidth](http://flexradio.flex-radio.narkive.com/dUks42BP/powersdr-filter-bandwidth)
 
