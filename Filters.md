@@ -20,6 +20,6 @@ The filters can be seen by listening to noise, as suggested in:
 [http://mail.flex-radio.biz/pipermail/flexradio_flex-radio.biz/2007-October/019052.html](http://mail.flex-radio.biz/pipermail/flexradio_flex-radio.biz/2007-October/019052.html)
 
 The test commands I used were:
->setTEST 3
->setRunState 4
->setSpectrumType 2 1
+>setTEST 3  
+>setRunState 4  
+>setSpectrumType 2 1  
